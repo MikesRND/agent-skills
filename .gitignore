@@ -1,0 +1,5 @@
+# Platform-specific discovery directories (created by setup.sh as symlinks)
+.agents/skills/
+
+# Original zip artifact
+agent-doc-skill.zip
